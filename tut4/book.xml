@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookCatalogue>
+  <book id="b1">
+    <title>JavaScript高级程序设计</title>
+    <author>Nicholas C. Zakas</author>
+    <price>99.00</price>
+  </book>
+  <book id="b3">
+    <title>XML实战指南</title>
+    <author>Robert Eckstein</author>
+    <price>68.50</price>
+  </book>
+  <book id="b3">
+    <title>HTML与CSS设计与构建网站</title>
+    <author>Jon Duckett</author>
+    <price>89.00</price>
+  </book>
+</bookCatalogue>
